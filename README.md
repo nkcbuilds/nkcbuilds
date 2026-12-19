@@ -1,1 +1,3 @@
-# Hi, I'm Navneet 👋 (nkcbuilds)
+# Hi, I'm NKC
+# I am THE ONE
+
